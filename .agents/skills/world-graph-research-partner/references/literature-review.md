@@ -27,6 +27,15 @@
 
 현재 프로젝트의 Literature와 Research State를 읽고 관련 문헌을 선택한다. 과거 논문의 개인 검토·novelty 판단은 Notion 이관 기록에 보존되어 있다. 그것을 현재 원문의 검증 결과로 취급하지 않는다.
 
+## BIGNet
+
+BIM 공간 그래프의 표현 학습을 검토할 때 다음 문헌을 출발점으로 사용하라. 상세 분석과 현재 프로젝트의 적용·미적용 결정은 Literature에서 제목 또는 DOI로 찾아 읽어라.
+
+- Han, J., Lu, X.-Z., & Lin, J.-R. (2025). *Pretrained graph neural network for embedding semantic, spatial, and topological data in building information models.* Computer-Aided Civil and Infrastructure Engineering, 40(26), 4607–4631. [원문 DOI](https://doi.org/10.1111/mice.70073).
+- 역할을 **Method inspiration**으로 두고, 의미·공간·위상 속성의 통합 표현, 관계 노드를 통한 GAT 정보 전달, GraphMAE2 기반 자기지도 사전학습을 참고하라. 속성 인코딩은 Table 3, 마스킹·복원과 잠재표현 예측은 Section 3.2.1을 확인하라.
+- 원논문의 BIM 설계 검토와 관측–지도 정합·실내 위치 추정의 문제·출력을 구분하라. 표현을 차용할 때 CityGML 속성 대응, 부분 가시성, 관계 정의와 건물 간 일반화를 검증하라. 논문의 차원·마스킹 비율·관계 범위를 새 과제의 고정 사양으로 복사하지 마라.
+- 참고문헌 등록을 모델·학습 방법의 채택으로 해석하지 마라. 세미나의 타 모델 결합 제안은 원논문의 성과 및 사용자의 연구 계획과 구분하고, 최신 사용자 결정 없이 검토 범위를 넓히지 마라.
+
 ## 조사에서 실행으로
 
 조사 결과는 핵심 발견과 근거, 본 연구와의 공통점·차이, 가져올 수 있는 방법이나 평가, 남은 가설과 그 검증으로 이어지게 하라. 방향 추천에는 중요한 문헌의 근거를 연결하되 가설을 확정 성과처럼 서술하지 마라.
